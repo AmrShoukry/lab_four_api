@@ -15,10 +15,12 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/users",
+              "raw": "http://localhost:3000/users",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users"
               ]
@@ -33,7 +35,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n    \"name\": \"Amr\",\r\n    \"email\": \"shoukryworkamr1@gmail.com\"\r\n}",
+              "raw": "{\r\n    \"name\": \"Ahmed\",\r\n    \"email\": \"ahmed@gmail.com\"\r\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -41,10 +43,12 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/users",
+              "raw": "http://localhost:3000/users",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users"
               ]
@@ -67,19 +71,15 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/users/:id",
+              "raw": "http://localhost:3000/users/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -100,19 +100,15 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/users/:id",
+              "raw": "http://localhost:3000/users/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -124,19 +120,15 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/users/:id",
+              "raw": "http://localhost:3000/users/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -148,19 +140,15 @@
             "method": "DELETE",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/users/:id",
+              "raw": "http://localhost:3000/users/2",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "users",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "2"
-                }
+                "2"
               ]
             }
           },
@@ -177,10 +165,12 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/posts",
+              "raw": "http://localhost:3000/posts",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts"
               ]
@@ -195,7 +185,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n    \"title\": \"Post1\",\r\n    \"content\": \"Content1\",\r\n    \"user_id\": 1\r\n}",
+              "raw": "{\r\n    \"title\": \"Post2\",\r\n    \"content\": \"Content222\",\r\n    \"user_id\": 1\r\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -203,10 +193,12 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/posts",
+              "raw": "http://localhost:3000/posts",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts"
               ]
@@ -229,19 +221,15 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/posts/:id",
+              "raw": "http://localhost:3000/posts/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -262,19 +250,15 @@
               }
             },
             "url": {
-              "raw": "{{HOST_URL}}/posts/:id",
+              "raw": "http://localhost:3000/posts/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -286,19 +270,15 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/posts/:id",
+              "raw": "http://localhost:3000/posts/1",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "1"
-                }
+                "1"
               ]
             }
           },
@@ -310,19 +290,15 @@
             "method": "DELETE",
             "header": [],
             "url": {
-              "raw": "{{HOST_URL}}/posts/:id",
+              "raw": "http://localhost:3000/posts/2",
+              "protocol": "http",
               "host": [
-                "{{HOST_URL}}"
+                "localhost"
               ],
+              "port": "3000",
               "path": [
                 "posts",
-                ":id"
-              ],
-              "variable": [
-                {
-                  "key": "id",
-                  "value": "2"
-                }
+                "2"
               ]
             }
           },
